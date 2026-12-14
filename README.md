@@ -4,7 +4,7 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h1>
 
-<h3 align="center"> 🤖 Full Stack web developer</h3>
+<h3 align="center"> 🤖 Full Stack web & mobile app developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Transforming+ideas+to+Reality;Making+Responsive+websites;Love+to+do+fun+projects&center=true&width=600&height=50&color=0080ff&vCenter=true&size=24">
