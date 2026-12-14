@@ -20,7 +20,7 @@
 
 ---
 # 💫 About Me:
-🔭 I’m currently doing bachelors in Computer Science.<br>👯 I’m looking to collaborate on fun websites.<br>🤝 I’m looking for help with amazing ideas to work on.<br>🌱 I’m currently learning full stack web development.<br>
+🔭 I’m currently doing bachelors in Computer Science.<br>👯 I’m looking to collaborate on fun websites.<br>🤝 I’m looking for help with amazing ideas to work on.<br>🌱 I’m currently learning AI models.<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samreen-580b12337?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ssamreen666789@gmail.com) 
